@@ -9,6 +9,6 @@ Automated local document helper that compresses oversized PDFs under strict uplo
 
 ## Installation
 ```bash
-git clone [https://github.com/YOUR-USERNAME/ai-workflow-helper.git](https://github.com/YOUR-USERNAME/ai-workflow-helper.git)
+git clone [https://github.com/IngMobin/ai-workflow-helper.git](https://github.com/IngMobin/ai-workflow-helper.git)
 cd ai-workflow-helper
 pip install -r requirements.txt
